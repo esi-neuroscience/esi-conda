@@ -58,4 +58,4 @@ dependencies:
     - nipype==1.12.*
     - neo==0.14.*
     - scikit-bio==0.7.*
-    - marimo==0.25.*
+    - marimo==0.26.*
