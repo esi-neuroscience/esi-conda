@@ -1,0 +1,56 @@
+#
+# Copyright (c) 2026 Ernst Strüngmann Institute (ESI) of the Max Planck Society
+#
+# SPDX-License-Identifier: CC-BY-NC-SA-1.0
+#
+name: esi-2026b
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.*
+  - pip=26.2.*
+  - brian2=2.11.*
+  - cmocean=4.0.*
+  - descartes=1.1.*
+  - esi-acme=2026.6.*
+  - graphviz=14.1.*
+  - h5py=3.16.*
+  - ipdb=0.13.*
+  - ipympl=0.10.*
+  - ipywidgets=8.1.*
+  - jupyterlab=4.6.*
+  - line_profiler=5.1.*
+  - lxml=6.2.*
+  - memory_profiler=0.61.*
+  - mne=1.13.*
+  - mne-bids=0.20.*
+  - nipype=1.10.*
+  - natsort=8.4.*
+  - nodejs=22.23.*
+  - numba=0.68.*
+  - numpydoc=1.11.*
+  - oct2py=6.1.*
+  - opencv=5.1.*
+  - pandas=3.1.*
+  - plotly=7.2.*
+  - pydantic=2.14.*
+  - pyfftw=0.15.*
+  - pynwb=4.2.*
+  - pytest=9.2.*
+  - scikit-bio=0.7.*
+  - scipy=1.18.*
+  - seaborn=0.13.*
+  - shapely=2.2.*
+  - sympy=1.14.*
+  - texttable=1.7.*
+  - widgetsnbextension=4.0.*
+
+  - pip:
+
+    - bycycle==1.2.*
+    - neo==0.14.*
+    - nitime==0.12.* ; platform_system != "Darwin"
+    - scikit-learn-intelex==2026.3.* ; platform_system == "Linux"
+    - scikit-image==0.26.* 
+    - scikit-learn==1.9.* ; platform_machine == "x86_64" and platform_system != "Darwin"
+    - marimo==0.26.*
